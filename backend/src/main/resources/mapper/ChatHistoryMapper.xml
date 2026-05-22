@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.festival.mapper.ChatHistoryMapper">
+
+    <insert id="insert">
+        INSERT INTO chat_history (session_id, role, content, festival_id)
+        VALUES (#{sessionId}, #{role}, #{content}, #{festivalId})
+    </insert>
+
+    <select id="findBySessionId" resultType="ChatHistory">
+        SELECT * FROM chat_history WHERE session_id = #{sessionId}
+        ORDER BY created_at ASC LIMIT 20
+    </select>
+
+</mapper>

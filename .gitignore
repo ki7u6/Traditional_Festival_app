@@ -1,0 +1,25 @@
+# HarmonyOS / DevEco Studio
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+
+# Java / Maven (backend)
+backend/target/
+backend/.idea/
+backend/*.iml
+backend/.mvn/
+
+# 敏感配置（含API密钥，请复制 application.yml.example 重命名为 application.yml 并填写）
+backend/src/main/resources/application.yml
+
+# Claude Code
+/.claude
